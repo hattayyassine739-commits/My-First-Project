@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fiche détaillée d'un produit CampingShop : description, caractéristiques et prix.">
+  <title>Fiche produit — CampingShop</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="produit">
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__interieur">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span>Camping<strong>Shop</strong></span>
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-bouton__barres" aria-hidden="true"></span>
+        <span class="sr-only">Ouvrir le menu</span>
+      </button>
+      <nav id="menu-principal" class="navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Catalogue</a></li>
+          <li><a href="panier.html" class="lien-panier">Panier <span class="compteur-panier" data-compteur-panier aria-label="articles dans le panier">0</span></a></li>
+          <li><a href="commande.html">Commande</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="conteneur section">
+      <nav class="fil-ariane" aria-label="Fil d'Ariane">
+        <ol id="fil-ariane">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Catalogue</a></li>
+        </ol>
+      </nav>
+      <div id="fiche-produit">
+        <p>Chargement du produit…</p>
+      </div>
+    </div>
+
+    <section class="section section--alt" aria-labelledby="titre-similaires" id="bloc-similaires" hidden>
+      <div class="conteneur">
+        <h2 id="titre-similaires" class="section__titre">Dans la même catégorie</h2>
+        <div class="grille-produits" id="produits-similaires"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__grille">
+      <section>
+        <h2 class="pied__titre">CampingShop</h2>
+        <p>Votre boutique de matériel de camping : tentes, couchage, cuisine, éclairage et accessoires pour partir l'esprit léger.</p>
+      </section>
+      <nav aria-label="Liens du pied de page">
+        <h2 class="pied__titre">Navigation</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Catalogue</a></li>
+          <li><a href="panier.html">Panier</a></li>
+          <li><a href="commande.html">Commande</a></li>
+          <li><a href="credits.html">Crédits des photos</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="pied__titre">Contact</h2>
+        <address>
+          Avenue Habib Bourguiba, Tunis<br>
+          <a href="mailto:contact@campingshop.tn">contact@campingshop.tn</a><br>
+          <a href="tel:+21671000000">+216 71 000 000</a>
+        </address>
+        <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Code source sur GitHub</a></p>
+      </section>
+    </div>
+    <p class="pied__bas">&copy; <span data-annee>2026</span> CampingShop — Site fictif réalisé dans le cadre du projet TI3 (ISTIC).</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

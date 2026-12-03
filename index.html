@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CampingShop : tentes, sacs de couchage, réchauds et accessoires de camping livrés partout en Tunisie.">
+  <title>CampingShop — Matériel de camping en ligne</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="accueil">
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__interieur">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span>Camping<strong>Shop</strong></span>
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-bouton__barres" aria-hidden="true"></span>
+        <span class="sr-only">Ouvrir le menu</span>
+      </button>
+      <nav id="menu-principal" class="navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="produits.html">Catalogue</a></li>
+          <li><a href="panier.html" class="lien-panier">Panier <span class="compteur-panier" data-compteur-panier aria-label="articles dans le panier">0</span></a></li>
+          <li><a href="commande.html">Commande</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="banniere" aria-labelledby="titre-banniere">
+      <div class="conteneur banniere__interieur">
+        <p class="banniere__surtitre">Nouvelle saison camping</p>
+        <h1 id="titre-banniere">Tout l'équipement pour vos nuits à la belle étoile</h1>
+        <p class="banniere__texte">Tentes, sacs de couchage, réchauds et accessoires sélectionnés pour camper léger, au chaud et en sécurité.</p>
+        <div class="banniere__actions">
+          <a class="bouton bouton--principal" href="produits.html">Voir le catalogue</a>
+          <a class="bouton bouton--clair" href="produits.html?categorie=tentes">Découvrir nos tentes</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="atouts" aria-label="Nos engagements">
+      <ul class="conteneur atouts__liste">
+        <li><span class="atouts__icone" aria-hidden="true">🚚</span><span><strong>Livraison offerte</strong> dès 300 DT d'achat</span></li>
+        <li><span class="atouts__icone" aria-hidden="true">💵</span><span><strong>Paiement à la livraison</strong> partout en Tunisie</span></li>
+        <li><span class="atouts__icone" aria-hidden="true">↩️</span><span><strong>Retour gratuit</strong> sous 14 jours</span></li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="titre-categories">
+      <div class="conteneur">
+        <h2 id="titre-categories" class="section__titre">Nos catégories</h2>
+        <p class="section__intro">Nos produits sont classés par type de matériel pour trouver rapidement ce qu'il vous faut.</p>
+        <ul class="grille-categories">
+          <li>
+            <a class="carte-categorie" href="produits.html?categorie=tentes">
+              <img src="images/produit1.jpg" alt="" width="600" height="450" loading="lazy">
+              <span class="carte-categorie__texte">
+                <span class="carte-categorie__nom">Tentes</span>
+                <span class="carte-categorie__desc">Dôme, tunnel ou familiale</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="carte-categorie" href="produits.html?categorie=couchage">
+              <img src="images/produit4.jpg" alt="" width="600" height="450" loading="lazy">
+              <span class="carte-categorie__texte">
+                <span class="carte-categorie__nom">Couchage</span>
+                <span class="carte-categorie__desc">Sacs de couchage et matelas</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="carte-categorie" href="produits.html?categorie=cuisine">
+              <img src="images/produit8.jpg" alt="" width="600" height="450" loading="lazy">
+              <span class="carte-categorie__texte">
+                <span class="carte-categorie__nom">Cuisine</span>
+                <span class="carte-categorie__desc">Réchauds et popotes</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="carte-categorie" href="produits.html?categorie=eclairage">
+              <img src="images/produit10.jpg" alt="" width="600" height="450" loading="lazy">
+              <span class="carte-categorie__texte">
+                <span class="carte-categorie__nom">Éclairage</span>
+                <span class="carte-categorie__desc">Lanternes et frontales</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="carte-categorie" href="produits.html?categorie=accessoires">
+              <img src="images/produit12.jpg" alt="" width="600" height="450" loading="lazy">
+              <span class="carte-categorie__texte">
+                <span class="carte-categorie__nom">Accessoires</span>
+                <span class="carte-categorie__desc">Sacs, chaises et gourdes</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="titre-vedette">
+      <div class="conteneur">
+        <h2 id="titre-vedette" class="section__titre">Produits mis en avant</h2>
+        <p class="section__intro">Les favoris de nos campeurs ce mois-ci.</p>
+        <div class="grille-produits" id="produits-vedette"></div>
+        <p class="centre"><a class="bouton bouton--contour" href="produits.html">Voir tous les produits</a></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titre-conseils">
+      <div class="conteneur">
+        <h2 id="titre-conseils" class="section__titre">Nos conseils de campeurs</h2>
+        <div class="grille-conseils">
+          <article class="conseil">
+            <h3>Choisir sa tente</h3>
+            <p>Prévoyez une place de plus que le nombre de campeurs pour ranger vos sacs, et vérifiez l'imperméabilité (3000 mm minimum).</p>
+          </article>
+          <article class="conseil">
+            <h3>Bien dormir dehors</h3>
+            <p>Choisissez un sac dont la température de confort est inférieure de 5 °C à la température prévue la nuit, et isolez-vous du sol avec un matelas.</p>
+          </article>
+          <article class="conseil">
+            <h3>Cuisiner en sécurité</h3>
+            <p>Utilisez toujours votre réchaud à l'extérieur de la tente, sur une surface plane et à l'abri du vent.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__grille">
+      <section>
+        <h2 class="pied__titre">CampingShop</h2>
+        <p>Votre boutique de matériel de camping : tentes, couchage, cuisine, éclairage et accessoires pour partir l'esprit léger.</p>
+      </section>
+      <nav aria-label="Liens du pied de page">
+        <h2 class="pied__titre">Navigation</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Catalogue</a></li>
+          <li><a href="panier.html">Panier</a></li>
+          <li><a href="commande.html">Commande</a></li>
+          <li><a href="credits.html">Crédits des photos</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="pied__titre">Contact</h2>
+        <address>
+          Avenue Habib Bourguiba, Tunis<br>
+          <a href="mailto:contact@campingshop.tn">contact@campingshop.tn</a><br>
+          <a href="tel:+21671000000">+216 71 000 000</a>
+        </address>
+        <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Code source sur GitHub</a></p>
+      </section>
+    </div>
+    <p class="pied__bas">&copy; <span data-annee>2026</span> CampingShop — Site fictif réalisé dans le cadre du projet TI3 (ISTIC).</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

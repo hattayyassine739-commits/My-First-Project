@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catalogue CampingShop : recherchez et filtrez nos tentes, sacs de couchage, réchauds et accessoires.">
+  <title>Catalogue — CampingShop</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="catalogue">
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__interieur">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span>Camping<strong>Shop</strong></span>
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-bouton__barres" aria-hidden="true"></span>
+        <span class="sr-only">Ouvrir le menu</span>
+      </button>
+      <nav id="menu-principal" class="navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html" aria-current="page">Catalogue</a></li>
+          <li><a href="panier.html" class="lien-panier">Panier <span class="compteur-panier" data-compteur-panier aria-label="articles dans le panier">0</span></a></li>
+          <li><a href="commande.html">Commande</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="conteneur section">
+      <h1 class="page__titre">Catalogue</h1>
+      <p class="section__intro">Recherchez un produit ou filtrez par type de matériel.</p>
+
+      <form class="filtres" id="form-filtres" action="produits.html" method="get" role="search">
+        <fieldset>
+          <legend class="sr-only">Rechercher et filtrer les produits</legend>
+          <div class="champ champ--recherche">
+            <label for="recherche">Rechercher</label>
+            <input type="search" id="recherche" name="q" placeholder="Ex. : tente, réchaud, lampe…" autocomplete="off">
+          </div>
+          <div class="champ">
+            <label for="filtre-categorie">Type de matériel</label>
+            <select id="filtre-categorie" name="categorie">
+              <option value="">Toutes les catégories</option>
+                <option value="tentes">Tentes</option>
+                <option value="couchage">Couchage</option>
+                <option value="cuisine">Cuisine</option>
+                <option value="eclairage">Éclairage</option>
+                <option value="accessoires">Accessoires</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="tri">Trier par</label>
+            <select id="tri" name="tri">
+              <option value="">Pertinence</option>
+              <option value="prix-croissant">Prix croissant</option>
+              <option value="prix-decroissant">Prix décroissant</option>
+              <option value="nom">Nom (A → Z)</option>
+            </select>
+          </div>
+          <button type="reset" class="bouton bouton--contour" id="reinitialiser">Réinitialiser</button>
+        </fieldset>
+      </form>
+
+      <p class="resultats" id="nb-resultats" aria-live="polite"></p>
+      <div class="grille-produits" id="liste-produits"></div>
+    </div>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__grille">
+      <section>
+        <h2 class="pied__titre">CampingShop</h2>
+        <p>Votre boutique de matériel de camping : tentes, couchage, cuisine, éclairage et accessoires pour partir l'esprit léger.</p>
+      </section>
+      <nav aria-label="Liens du pied de page">
+        <h2 class="pied__titre">Navigation</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Catalogue</a></li>
+          <li><a href="panier.html">Panier</a></li>
+          <li><a href="commande.html">Commande</a></li>
+          <li><a href="credits.html">Crédits des photos</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="pied__titre">Contact</h2>
+        <address>
+          Avenue Habib Bourguiba, Tunis<br>
+          <a href="mailto:contact@campingshop.tn">contact@campingshop.tn</a><br>
+          <a href="tel:+21671000000">+216 71 000 000</a>
+        </address>
+        <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Code source sur GitHub</a></p>
+      </section>
+    </div>
+    <p class="pied__bas">&copy; <span data-annee>2026</span> CampingShop — Site fictif réalisé dans le cadre du projet TI3 (ISTIC).</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

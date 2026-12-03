@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Votre panier CampingShop : modifiez les quantités et passez commande.">
+  <title>Mon panier — CampingShop</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="panier">
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__interieur">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="" width="40" height="40">
+        <span>Camping<strong>Shop</strong></span>
+      </a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-bouton__barres" aria-hidden="true"></span>
+        <span class="sr-only">Ouvrir le menu</span>
+      </button>
+      <nav id="menu-principal" class="navigation" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Catalogue</a></li>
+          <li><a href="panier.html" aria-current="page" class="lien-panier">Panier <span class="compteur-panier" data-compteur-panier aria-label="articles dans le panier">0</span></a></li>
+          <li><a href="commande.html">Commande</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="conteneur section">
+      <h1 class="page__titre">Mon panier</h1>
+      <div class="panier" id="panier">
+        <section class="panier__articles" aria-labelledby="titre-articles">
+          <h2 id="titre-articles" class="sr-only">Articles du panier</h2>
+          <ul class="liste-panier" id="liste-panier"></ul>
+        </section>
+        <aside class="recap" id="recap-panier" aria-labelledby="titre-recap">
+          <h2 id="titre-recap" class="recap__titre">Récapitulatif</h2>
+          <dl class="recap__lignes">
+            <div><dt>Sous-total</dt><dd id="panier-sous-total">0,000 DT</dd></div>
+            <div><dt>Livraison standard</dt><dd id="panier-livraison">0,000 DT</dd></div>
+            <div class="recap__total"><dt>Total</dt><dd id="panier-total">0,000 DT</dd></div>
+          </dl>
+          <p class="recap__info" id="panier-info-livraison"></p>
+          <a class="bouton bouton--principal bouton--bloc" href="commande.html">Passer la commande</a>
+          <button type="button" class="bouton bouton--lien" id="vider-panier">Vider le panier</button>
+        </aside>
+      </div>
+      <div class="panier-vide" id="panier-vide" hidden>
+        <p>Votre panier est vide pour le moment.</p>
+        <a class="bouton bouton--principal" href="produits.html">Découvrir le catalogue</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur pied__grille">
+      <section>
+        <h2 class="pied__titre">CampingShop</h2>
+        <p>Votre boutique de matériel de camping : tentes, couchage, cuisine, éclairage et accessoires pour partir l'esprit léger.</p>
+      </section>
+      <nav aria-label="Liens du pied de page">
+        <h2 class="pied__titre">Navigation</h2>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produits.html">Catalogue</a></li>
+          <li><a href="panier.html">Panier</a></li>
+          <li><a href="commande.html">Commande</a></li>
+          <li><a href="credits.html">Crédits des photos</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="pied__titre">Contact</h2>
+        <address>
+          Avenue Habib Bourguiba, Tunis<br>
+          <a href="mailto:contact@campingshop.tn">contact@campingshop.tn</a><br>
+          <a href="tel:+21671000000">+216 71 000 000</a>
+        </address>
+        <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Code source sur GitHub</a></p>
+      </section>
+    </div>
+    <p class="pied__bas">&copy; <span data-annee>2026</span> CampingShop — Site fictif réalisé dans le cadre du projet TI3 (ISTIC).</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
